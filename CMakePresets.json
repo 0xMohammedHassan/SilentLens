@@ -1,0 +1,50 @@
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "vs2022-x64",
+            "displayName": "VS 2022 x64",
+            "generator": "Visual Studio 17 2022",
+            "architecture": "x64",
+            "binaryDir": "${sourceDir}/build/vs2022-x64",
+            "cacheVariables": {
+                "CMAKE_CXX_STANDARD": "20"
+            }
+        },
+        {
+            "name": "ninja-x64-release",
+            "displayName": "Ninja x64 Release",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/ninja-x64-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_CXX_STANDARD": "20"
+            }
+        },
+        {
+            "name": "ninja-x64-debug",
+            "displayName": "Ninja x64 Debug",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/ninja-x64-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_CXX_STANDARD": "20"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "vs2022-x64",
+            "configurePreset": "vs2022-x64",
+            "configuration": "Release"
+        },
+        {
+            "name": "ninja-x64-release",
+            "configurePreset": "ninja-x64-release"
+        },
+        {
+            "name": "ninja-x64-debug",
+            "configurePreset": "ninja-x64-debug"
+        }
+    ]
+}

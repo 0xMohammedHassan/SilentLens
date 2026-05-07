@@ -1,0 +1,11 @@
+{
+  "name": "Discord",
+  "match_title": "Discord",
+  "regions": [
+    { "name": "server_list", "type": "ignore", "x": 0.0, "y": 0.0, "w": 0.05, "h": 1.0 },
+    { "name": "channels", "type": "chrome", "x": 0.05, "y": 0.0, "w": 0.15, "h": 1.0 },
+    { "name": "toolbar", "type": "chrome", "x": 0.20, "y": 0.0, "w": 0.80, "h": 0.05 },
+    { "name": "chat", "type": "content", "x": 0.20, "y": 0.05, "w": 0.80, "h": 0.88 },
+    { "name": "input", "type": "content", "x": 0.20, "y": 0.93, "w": 0.80, "h": 0.07 }
+  ]
+}

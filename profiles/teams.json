@@ -1,0 +1,11 @@
+{
+  "name": "Microsoft Teams",
+  "match_title": "Teams",
+  "regions": [
+    { "name": "sidebar", "type": "ignore", "x": 0.0, "y": 0.0, "w": 0.04, "h": 1.0 },
+    { "name": "nav_panel", "type": "chrome", "x": 0.04, "y": 0.0, "w": 0.18, "h": 1.0 },
+    { "name": "header", "type": "chrome", "x": 0.22, "y": 0.0, "w": 0.78, "h": 0.06 },
+    { "name": "chat", "type": "content", "x": 0.22, "y": 0.06, "w": 0.78, "h": 0.86 },
+    { "name": "compose", "type": "content", "x": 0.22, "y": 0.92, "w": 0.78, "h": 0.08 }
+  ]
+}

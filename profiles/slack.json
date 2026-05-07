@@ -1,0 +1,10 @@
+{
+  "name": "Slack",
+  "match_title": "Slack",
+  "regions": [
+    { "name": "sidebar", "type": "ignore", "x": 0.0, "y": 0.0, "w": 0.18, "h": 1.0 },
+    { "name": "toolbar", "type": "chrome", "x": 0.18, "y": 0.0, "w": 0.82, "h": 0.06 },
+    { "name": "messages", "type": "content", "x": 0.18, "y": 0.06, "w": 0.82, "h": 0.88 },
+    { "name": "input", "type": "content", "x": 0.18, "y": 0.94, "w": 0.82, "h": 0.06 }
+  ]
+}
